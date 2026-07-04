@@ -1,12 +1,18 @@
 # Cuphead Decompilation 🚧
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Unity-2017.4.9f1-blue?style=for-the-badge&logo=unity&logoColor=white" alt="Unity Version">
-  <img src="https://img.shields.io/badge/Status-In--Development-orange?style=for-the-badge" alt="Project Status">
-  <img src="https://img.shields.io/badge/Platform-PC%20%7C%20Android%20%7C%20PS2%20(Planned)-success?style=for-the-badge" alt="Platforms">
+  <g-emoji class="g-emoji" alias="star">⭐</g-emoji> <strong>An advanced decompilation of Cuphead!</strong> <g-emoji class="g-emoji" alias="star">⭐</g-emoji>
 </p>
 
-An advanced decompilation and preservation project for **Cuphead**, the critically acclaimed run-and-gun action game by Studio MDHR. This repository focuses on rebuilding the game within Unity to allow for educational study, deep modding, and experimental platform porting.
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-2017.4.9f1-blue?style=for-the-badge&logo=unity&logoColor=white" alt="Unity Version">
+  <img src="https://img.shields.io/badge/Status-In--Development-orange?style=for-the-badge" alt="Project Status">
+  <img src="https://img.shields.io/badge/Platform-PC%20%7C%20Mobile%20(Planned)-success?style=for-the-badge" alt="Platforms">
+</p>
+
+---
+
+A preservation and reverse-engineering project for **Cuphead**, the critically acclaimed run-and-gun action game by Studio MDHR. This repository focuses on rebuilding the game within Unity to allow for educational study, deep modding, and experimental platform porting.
 
 ![Project Preview](thumbnail.png)
 
@@ -28,8 +34,7 @@ The decompilation was released early to encourage community contributions and ac
 - [ ] **Code Refactoring** `🛠️` — Cleaning up decompiled scripts for better human readability.
 - [ ] **Global Optimization** `🛠️` — Improving performance and stripping engine overhead.
 - [ ] **Model & Rig Fixes** `🛠️` — Restoring fully functional asset behaviors and models.
-- [ ] **Android Port** `🛠️` — Developing an optimized mobile deployment pipeline.
-- [ ] **PS2 Port Research** `🛠️` — Investigating asset reduction and compatibility for legacy hardware.
+- [ ] **Mobile Port** `🛠️` — Developing an optimized mobile deployment pipeline.
 
 ---
 
@@ -45,6 +50,5 @@ The decompilation was released early to encourage community contributions and ac
 
 ## 🧑‍💻 Credits & Contributors
 
-* **[RatCatcherVr](https://github.com/RatCatcherVr-dev)** — Project maintenance, Unity upgrade, and porting development.
-* **[tanos](https://github.com/tanosshi)** — Core initial decompilation work.
+* **[RatCatcherVr](https://github.com/RatCatcherVr-dev)** — Core initial decompilation, project maintenance, Unity upgrade, and porting development.
 * **[Studio MDHR](https://studiomdhr.com/)** — The absolute legends who created Cuphead. All rights to the original game, art, and music belong entirely to them.
